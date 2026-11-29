@@ -1,0 +1,33 @@
+<script>
+/* Enquiry form checks: 10-digit Indian mobile number and a valid email address */
+(function(){
+  function tidyPhone(v){
+    var d=String(v||'').replace(/[^\d+]/g,'');
+    d=d.replace(/^\+?91/,'').replace(/^0+/,'');
+    return d;
+  }
+  var emailRe=/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/;
+  document.querySelectorAll('form').forEach(function(f){
+    var ph=f.querySelector('input[type="tel"]'), em=f.querySelector('input[type="email"]');
+    if(ph){
+      ph.setAttribute('inputmode','numeric');ph.setAttribute('maxlength','20');
+      ph.setAttribute('placeholder','10-digit mobile number');ph.setAttribute('autocomplete','tel');
+    }
+    if(em){em.setAttribute('autocomplete','email');}
+    f.addEventListener('submit',function(e){
+      var ok=true;
+      if(ph){
+        var p=tidyPhone(ph.value);
+        if(!/^[6-9]\d{9}$/.test(p)){ph.setCustomValidity('Please enter a valid 10-digit mobile number (starting with 6, 7, 8 or 9).');ok=false;}
+        else{ph.setCustomValidity('');ph.value=p;}
+      }
+      if(em&&em.value.trim()!==''){
+        if(!emailRe.test(em.value.trim())){em.setCustomValidity('Please enter a valid email address, like name@example.com.');ok=false;}
+        else{em.setCustomValidity('');em.value=em.value.trim();}
+      }
+      if(!ok){e.preventDefault();(f.querySelector(':invalid')||ph||em).reportValidity();}
+    });
+    [ph,em].forEach(function(el){if(el)el.addEventListener('input',function(){el.setCustomValidity('');});});
+  });
+})();
+</script>
