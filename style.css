@@ -1,3 +1,5 @@
+/* keep the scrollbar track on every page so the menu does not shift on short pages */
+html{overflow-y:scroll;scrollbar-gutter:stable}
 
         :root {
             --primary: #008080; 
