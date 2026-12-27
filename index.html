@@ -596,5 +596,12 @@ document.querySelector('#enquiry form').addEventListener('submit',function(e){e.
 fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){return r.json()}).then(function(d){if(d.success){location.href='/thank-you/'}else{throw 0}}).catch(function(){f.submit()});});
 </script>
 {% include morebox.html %}
+<script>
+(function(){try{var q=new URLSearchParams(location.search).get('service');if(!q)return;
+var m=document.getElementById('message');if(m&&!m.value){m.value='Requirement: '+q+'. ';}
+var a=document.getElementById('asset_class');if(a)a.selectedIndex=0;
+if(location.hash==='#enquiry'){setTimeout(function(){var e=document.getElementById('enquiry');if(e)e.scrollIntoView();if(m){m.focus();m.setSelectionRange(m.value.length,m.value.length);}},300);}
+}catch(e){}})();
+</script>
 </body>
 </html>
