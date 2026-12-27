@@ -1,9 +1,10 @@
 ---
 layout: default
-title: Valuation Books and ExamNest Test Series
+title: "Valuation Books & ExamNest Test Series | Goyal Valuers"
 description: Valuation books and the ExamNest online test series by Er. Chandan Goyal (Goyal Valuers). Buy on WhatsApp.
 permalink: /books/
 ---
+{% assign sb = site.data.books.items %}{% raw %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Valuation books by Er. Chandan Goyal","itemListElement":[{% endraw %}{% for b in sb %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Book","name":{{ b.title | append: " " | append: b.volume | strip | jsonify }},"author":{"@type":"Person","name":"Er. Chandan Goyal"},"inLanguage":"en"{% if b.cover and b.cover != "" %},"image":"https://plantmachineryvaluation.in/{{ b.cover }}"{% endif %}}}{% unless forloop.last %},{% endunless %}{% endfor %}{% raw %}]}</script>{% endraw %}
 <section class="bk-hero">
 <div class="bk-hero-in">
 <div class="bk-hero-text">

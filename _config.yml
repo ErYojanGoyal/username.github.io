@@ -1,4 +1,6 @@
-rl: "https://plantmachineryvaluation.in"
+url: "https://plantmachineryvaluation.in"
+lang: en-IN
+locale: en_IN
 title: "Er. Chandan Goyal - IBBI Registered Valuer (P&M)"
 plugins:
   - jekyll-sitemap
