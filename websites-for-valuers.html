@@ -5,112 +5,118 @@ description: "We design websites for anyone: businesses, shops, professionals, i
 permalink: /websites-for-valuers/
 ---
 <style>
-.wv-hero{background:linear-gradient(135deg,var(--secondary),#7a2a36);color:#fff;padding:60px 5%}
-.wv-hero .wrap{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.wv-hero h1{font-size:2.3rem;line-height:1.2;margin:0 0 14px;color:#fff}
-.wv-hero h1.wv-loud{font-size:3.4rem;line-height:1.1;font-weight:800;letter-spacing:-.5px;text-transform:none}
-.wv-hero h1.wv-loud em{font-style:normal;color:#7ef5c4}
-.wv-sub{font-size:1.35rem!important;font-weight:600;opacity:1!important}
-.wv-hero p{font-size:1.05rem;opacity:.95;margin:0 0 20px}
-.wv-eyebrow{display:inline-block;background:rgba(255,255,255,.15);padding:5px 14px;border-radius:20px;font-size:.8rem;font-weight:bold;letter-spacing:.5px;margin-bottom:14px}
-.wv-team{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.wv-person{background:rgba(255,255,255,.12);border-radius:10px;padding:10px 16px;font-size:.9rem}
-.wv-person b{display:block;font-size:1rem}
-.wv-browser{background:#fff;border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.35);overflow:hidden;color:var(--dark)}
-.wv-bar{background:#e8ecef;padding:9px 12px;display:flex;gap:6px;align-items:center}
-.wv-bar i{width:10px;height:10px;border-radius:50%;background:#c3cad0;display:block}
-.wv-bar span{background:#fff;border-radius:12px;font-size:.7rem;padding:3px 12px;margin-left:10px;color:#666}
-.wv-screen{padding:16px}
-.wv-line{height:10px;border-radius:5px;background:#e6d6b3;margin:8px 0}
-.wv-line.t{height:16px;width:70%;background:var(--secondary)}
-.wv-line.s{width:90%}.wv-line.m{width:60%}
-.wv-btns{display:flex;gap:8px;margin:12px 0}
-.wv-btns b{height:22px;border-radius:6px;background:var(--primary);width:90px;display:block}
-.wv-btns b+b{background:var(--whatsapp);width:80px}
-.wv-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
-.wv-mini div{border:1px solid #e6d6b3;border-bottom:4px solid var(--primary);border-radius:6px;height:46px}
-.wv-steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;list-style:none;padding:0}
-.wv-steps li{counter-increment:s;background:#fff;border:1px solid #ddd;border-radius:12px;padding:22px 18px;position:relative}
-.wv-steps li:before{content:counter(s);position:absolute;top:-14px;left:16px;background:var(--primary);color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}
-.wv-cta{background:var(--secondary);color:#fff;text-align:center;padding:50px 5%}
-.wv-cta h2{color:#fff;margin:0 0 10px}
-.wv-note{font-size:.85rem;color:#555;max-width:760px;margin:20px auto 0;text-align:center}
-@media(max-width:800px){.wv-hero .wrap{grid-template-columns:1fr}.wv-hero h1{font-size:1.7rem}.wv-hero h1.wv-loud{font-size:2.4rem}.wv-sub{font-size:1.1rem!important}}
+.ws{--m:var(--secondary);--g:var(--primary);font-family:inherit;color:#2a2226}
+.ws *{box-sizing:border-box}
+.ws-wrap{max-width:1180px;margin:0 auto;padding:0 5%}
+.ws-hero{background:linear-gradient(120deg,#fbf6ea 0%,#f4e8cf 55%,#efdcb8 100%);padding:64px 0 56px;overflow:hidden}
+.ws-hero .ws-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.ws-pill{display:inline-block;background:#fff;border:1px solid #e6d6b3;border-radius:8px;padding:7px 14px;font-size:.8rem;font-weight:700;letter-spacing:.4px;color:var(--m)}
+.ws-pill:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g);margin-right:8px}
+.ws-hero h1{font-family:Georgia,serif;font-size:3.5rem;line-height:1.08;margin:18px 0 10px;color:var(--m);letter-spacing:-.5px}
+.ws-hero h1 em{font-style:normal;color:var(--g)}
+.ws-hero h1 u{text-decoration:none;display:inline-block;border-bottom:5px solid var(--g);line-height:1}
+.ws-lead{font-size:1.2rem;font-weight:600;color:#3a2a30;margin:0 0 10px}
+.ws-hero p.ws-txt{font-size:1.02rem;color:#4a3e43;margin:0 0 22px;max-width:520px}
+.ws-btns{display:flex;flex-wrap:wrap;gap:12px}
+.ws-b{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent}
+.ws-b.wa{background:#1f9d55;color:#fff}.ws-b.out{background:#fff;color:var(--m);border-color:#d9c493}
+.ws-b:hover{filter:brightness(.95)}
+.ws-mini{display:flex;flex-wrap:wrap;gap:0;margin-top:30px}
+.ws-mini div{padding:0 22px;border-left:1px solid #d9c493}.ws-mini div:first-child{padding-left:0;border:0}
+.ws-mini b{display:block;font-size:1.5rem;color:var(--m);font-family:Georgia,serif}.ws-mini span{font-size:.82rem;color:#5a4d52}
+.ws-stack{position:relative;height:380px}
+.ws-win{position:absolute;background:#fff;border-radius:12px;box-shadow:0 18px 40px rgba(91,26,36,.25);overflow:hidden;width:78%}
+.ws-win .bar{background:#efe6d2;padding:9px 12px;display:flex;gap:6px;align-items:center}
+.ws-win .bar i{width:9px;height:9px;border-radius:50%;background:#cdbf9f}
+.ws-win .bar span{background:#fff;border-radius:10px;font-size:.7rem;padding:2px 12px;margin-left:8px;color:#6a5a50}
+.ws-win .scr{padding:16px 16px 22px}
+.ws-win .ln{height:9px;border-radius:5px;background:#eadcbc;margin:7px 0}.ws-win .ln.t{height:15px;width:65%;background:var(--m)}.ws-win .ln.s{width:88%}.ws-win .ln.m{width:55%}
+.ws-win .bt{display:flex;gap:7px;margin:12px 0 0}.ws-win .bt b{height:20px;width:80px;border-radius:5px;background:var(--g)}.ws-win .bt b+b{background:#1f9d55;width:70px}
+.ws-win.w1{top:0;left:0;z-index:1}.ws-win.w2{top:90px;right:0;z-index:2}.ws-win.w3{top:200px;left:6%;z-index:3}
+.ws-tag{position:absolute;right:2%;bottom:0;z-index:4;background:#fff;border-radius:10px;padding:10px 16px;box-shadow:0 10px 24px rgba(0,0,0,.15);font-size:.85rem}
+.ws-tag b{display:block;color:var(--m)}
+.ws-strip{background:#fff;border-bottom:1px solid #eee}
+.ws-strip .ws-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:20px;padding-bottom:20px}
+.ws-strip div{display:flex;gap:12px;align-items:center;padding:0 12px;border-left:1px solid #eee}.ws-strip div:first-child{border:0}
+.ws-strip .ic{flex:0 0 42px;height:42px;border-radius:50%;background:#f7efdc;display:grid;place-items:center;font-size:1.2rem}
+.ws-strip b{display:block;color:var(--m);font-size:.98rem}.ws-strip span{font-size:.82rem;color:#665a5f}
+.ws-sec{padding:64px 0}.ws-sec.alt{background:#faf6ee}
+.ws-kick{color:var(--g);font-size:.8rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin:0 0 6px}
+.ws-h2{font-family:Georgia,serif;font-size:2.2rem;color:var(--m);margin:0 0 8px;line-height:1.15}
+.ws-sub{color:#5a4d52;max-width:680px;margin:0 0 30px}
+.ws-feats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ws-f{background:#fff;border:1px solid #eadfc6;border-radius:12px;padding:20px 18px;transition:.2s}
+.ws-f:hover{box-shadow:0 10px 26px rgba(91,26,36,.12);transform:translateY(-3px)}
+.ws-f .ic{width:44px;height:44px;border-radius:10px;background:#f7efdc;display:grid;place-items:center;font-size:1.3rem;margin-bottom:12px}
+.ws-f h3{margin:0 0 6px;font-size:1.02rem;color:var(--m)}.ws-f p{margin:0;font-size:.88rem;color:#554a4f;line-height:1.5}
+.ws-sites{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.ws-site{background:#fff;border:1px solid #eadfc6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+.ws-site .bar{background:#efe6d2;padding:10px 14px;display:flex;gap:6px;align-items:center}
+.ws-site .bar i{width:9px;height:9px;border-radius:50%;background:#cdbf9f}
+.ws-site .bar span{background:#fff;border-radius:10px;font-size:.78rem;padding:3px 14px;margin-left:8px;color:#6a5a50;flex:1;max-width:260px}
+.ws-site .bd{padding:22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.ws-site .live{align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:1px;color:#1f7a45;background:#e4f4ea;padding:3px 10px;border-radius:20px}
+.ws-site h3{margin:0;font-size:1.35rem}.ws-site h3 a{color:var(--m);text-decoration:none}
+.ws-site blockquote{margin:0;flex:1;border-left:3px solid var(--g);padding-left:14px;color:#3a2f34;line-height:1.55}
+.ws-site blockquote p{margin:0 0 6px}.ws-site .by{font-weight:700;color:var(--m);font-size:.9rem}
+.ws-site .vis{align-self:flex-start;color:var(--m);font-weight:700;text-decoration:none;border:2px solid var(--m);border-radius:8px;padding:9px 18px}
+.ws-site .vis:hover{background:var(--m);color:#fff}
+.ws-team{background:linear-gradient(110deg,#4a1019,#7a2a36);color:#fff;border-radius:16px;padding:34px 40px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.ws-team .pp{display:flex;gap:20px;align-items:center}.ws-team .pp+.pp{border-left:1px solid rgba(255,255,255,.25);padding-left:34px}.ws-team .ph{flex:0 0 96px;height:96px;border-radius:50%;background:#e6c56f;color:#4a1019;display:grid;place-items:center;font:700 1.9rem Georgia,serif;border:4px solid #d9b866}
+.ws-team img{width:96px;height:96px;flex:0 0 96px;border-radius:50%;object-fit:cover;object-position:center top;border:4px solid #d9b866}
+.ws-team .kk{color:#e6c56f;font-size:.78rem;font-weight:800;letter-spacing:1.5px}
+.ws-team h3{margin:4px 0 4px;font-size:1.6rem;font-family:Georgia,serif;color:#fff}.ws-team p{margin:0;opacity:.92;font-size:.95rem}
+.ws-team .pe{border-left:1px solid rgba(255,255,255,.25);padding-left:30px}
+.ws-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.ws-st{background:#fff;border:1px solid #eadfc6;border-radius:12px;padding:24px 20px;position:relative;counter-increment:s}
+.ws-st:before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--m);color:#e6c56f;font-weight:800;margin-bottom:12px}
+.ws-st b{display:block;color:var(--m);font-size:1.1rem;margin-bottom:4px}.ws-st span{font-size:.9rem;color:#554a4f}
+.ws-enq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.ws-enq .info{background:var(--m);color:#fff;border-radius:16px;padding:32px 30px}
+.ws-enq .info h3{color:#fff;font-family:Georgia,serif;font-size:1.6rem;margin:0 0 10px}
+.ws-enq .info p{opacity:.92;margin:0 0 18px}.ws-enq .info a{color:#e6c56f;font-weight:700}
+.ws-enq .info li{list-style:none;margin:0 0 12px}.ws-enq .info ul{padding:0;margin:0}
+.ws-enq .fm{background:#fff;border:1px solid #eadfc6;border-radius:16px;padding:28px}
+.ws-enq .fm .enquiry-container{box-shadow:none;border:0;padding:0;margin:0;max-width:none}
+.ws-note{font-size:.82rem;color:#665a5f;max-width:820px;margin:28px auto 0;text-align:center;padding:0 5%}
+@media(max-width:900px){.ws-hero .ws-wrap,.ws-enq{grid-template-columns:1fr}.ws-hero h1{font-size:2.5rem}.ws-feats{grid-template-columns:repeat(2,1fr)}.ws-strip .ws-wrap{grid-template-columns:repeat(2,1fr)}.ws-sites{grid-template-columns:1fr}.ws-steps{grid-template-columns:repeat(2,1fr)}.ws-team{grid-template-columns:1fr;padding:28px 22px}.ws-team .pp+.pp{border:0;padding:0}.ws-stack{height:330px}.ws-h2{font-size:1.7rem}}
+@media(max-width:520px){.ws-feats,.ws-steps{grid-template-columns:1fr}.ws-mini div{padding:0 14px}}
 </style>
-<section class="wv-hero"><div class="wrap">
+<div class="ws">
+<section class="ws-hero"><div class="ws-wrap">
 <div>
-<span class="wv-eyebrow">WEBSITE DESIGN SERVICE</span>
-<h1 class="wv-loud">We Design <em>Websites</em> for Anyone</h1>
-<p class="wv-sub">Businesses, shops, professionals, institutes, valuers and valuation firms: a website that brings enquiries, not just a visiting card.</p>
-<p>Clear pages, an enquiry form and WhatsApp buttons that work on mobile. We have built sites for valuers and for businesses such as lumacandle.in.</p>
-<a href="https://wa.me/919465353872?text=Hello%2C%20I%20am%20interested%20in%20a%20website." class="btn" style="background:var(--whatsapp)" target="_blank" rel="noopener">WhatsApp for a quote</a>
-<a href="tel:+919465353872" class="btn" style="background:#fff;color:var(--secondary);margin-left:8px">📞 Call 9465353872</a>
-<p style="margin:16px 0 0;font-size:.95rem">✉️ <a href="mailto:chandan.jgn@gmail.com" style="color:#fff;text-decoration:underline">chandan.jgn@gmail.com</a></p>
-<div class="wv-team">
-<div class="wv-person"><b>Yojan Goyal</b>Website designer</div>
-<div class="wv-person"><b>Er. Chandan Goyal, MCA</b>Content, strategy and valuation know-how</div>
-</div></div>
-<div class="wv-browser" aria-hidden="true"><div class="wv-bar"><i></i><i></i><i></i><span>yourbusiness.in</span></div>
-<div class="wv-screen"><div class="wv-line t"></div><div class="wv-line s"></div><div class="wv-line m"></div>
-<div class="wv-btns"><b></b><b></b></div><div class="wv-mini"><div></div><div></div><div></div></div></div></div>
-</div></section>
-
-<section><div class="container"><h2 class="section-title">What your website can include</h2>
-<p style="text-align:center;font-size:1.15rem;font-weight:600;color:var(--secondary);max-width:760px;margin:-20px auto 30px">Every website is designed <u>as per the requirements of the client</u>. You choose what you need.</p><div class="grid">
-<div class="assignment-card"><span class="tag">Services</span><p>A clear page for each service or product you offer (for valuers: plant &amp; machinery, land &amp; building, securities, IBC), written the way customers search for them.</p></div>
-<div class="assignment-card"><span class="tag">Credibility</span><p>Your registration or licence details, qualifications, experience and a short profile, so a visitor can trust you within seconds.</p></div>
-<div class="assignment-card"><span class="tag">Empanelments</span><p>Show the clients, banks, institutions or organisations you work with or are empanelled with, in one clean section you can update yourself.</p></div>
-<div class="assignment-card"><span class="tag">Assignments &amp; testimonials</span><p>Past work and customer feedback, with client names kept confidential where needed.</p></div>
-<div class="assignment-card"><span class="tag">Sample reports</span><p>A library of samples, catalogues or redacted reports to view or download, so customers see what they will receive.</p></div>
-<div class="assignment-card"><span class="tag">Articles &amp; guides</span><p>Helpful articles on your field. They bring search visitors and show your expertise.</p></div>
-<div class="assignment-card"><span class="tag">Books &amp; courses</span><p>Display your products, books or courses with price and discount, and let customers order or enquire on WhatsApp.</p></div>
-<div class="assignment-card"><span class="tag">Enquiries</span><p>Enquiry form with phone and email checks, plus call and WhatsApp buttons, so a customer can reach you in one tap.</p></div>
-<div class="assignment-card"><span class="tag">Google visibility</span><p>Search-friendly pages, sitemap, Google Maps and Business Profile guidance, so customers can find you nearby.</p></div>
-<div class="assignment-card"><span class="tag">Google Ads</span><p>Optional landing pages and enquiry tracking, so you can see which ads bring real leads.</p></div>
-<div class="assignment-card"><span class="tag">Mobile-friendly</span><p>Clean design that reads well on phones, where most customers first open your website.</p></div>
-<div class="assignment-card"><span class="tag">Easy updates</span><p>Add articles, products, testimonials or work samples yourself through a simple editor, with no developer needed.</p></div>
-</div></div></section>
-
-<style>
-.wv-works{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px}
-.wv-work{background:#fff;border:1px solid #ddd;border-top:5px solid var(--primary);border-radius:10px;padding:22px 24px;display:flex;flex-direction:column;gap:14px;text-align:left}
-.wv-work h3{margin:0;font-size:1.3rem}.wv-work h3 a{color:var(--secondary);text-decoration:none}.wv-work h3 a:hover{text-decoration:underline}
-.wv-work blockquote{margin:0;flex:1;font-size:1rem;line-height:1.6;border-left:3px solid #ddd;padding-left:14px}
-.wv-work blockquote p{margin:0 0 8px}
-.wv-work .wv-by{font-weight:700;color:var(--secondary)}
-.wv-work .btn{align-self:flex-start}
-</style>
-<section style="background:var(--light)"><div class="container"><h2 class="section-title">Websites we have designed</h2>
-<p style="text-align:center;max-width:720px;margin:-20px auto 30px">Every website below is developed by <strong>Goyal Valuers</strong>. Each one is live, with what the client says about working with us.</p>
-<div class="wv-works">
-<div class="wv-work"><div class="wv-work-top"><h3><a href="https://lumacandle.in" target="_blank" rel="noopener">lumacandle.in</a></h3></div>
-<blockquote><p>&ldquo;Understood our requirements, embedded them clearly. Timely response. Highly recommended!&rdquo;</p><p class="wv-by">&mdash; LUMA Candles</p></blockquote>
-<a href="https://lumacandle.in" class="btn" style="background:var(--secondary)" target="_blank" rel="noopener">Visit lumacandle.in</a></div>
-<div class="wv-work"><div class="wv-work-top"><h3><a href="https://gscjgn.in" target="_blank" rel="noopener">gscjgn.in</a></h3></div>
-<blockquote><p>&ldquo;Very professional. Understood our needs quickly and delivered more than we expected. Thanks Sir.&rdquo;</p><p class="wv-by">&mdash; gscjgn.in</p></blockquote>
-<a href="https://gscjgn.in" class="btn" style="background:var(--secondary)" target="_blank" rel="noopener">Visit gscjgn.in</a></div>
-<div class="wv-work"><div class="wv-work-top"><h3><a href="https://aseeminvestments.in" target="_blank" rel="noopener">aseeminvestments.in</a></h3></div>
-<blockquote><p>&ldquo;A perfect website for our needs: no flaws, no error messages, delivered within the committed time.&rdquo;</p><p class="wv-by">&mdash; aseeminvestments.in</p></blockquote>
-<a href="https://aseeminvestments.in" class="btn" style="background:var(--secondary)" target="_blank" rel="noopener">Visit aseeminvestments.in</a></div>
-<div class="wv-work"><div class="wv-work-top">
-<h3><a href="https://goyalelectronics.com" target="_blank" rel="noopener">goyalelectronics.com</a></h3></div>
-<blockquote><p>&ldquo;Professional website at a very reasonable fee. Excellent value for money.&rdquo;</p><p class="wv-by">&mdash; goyalelectronics.com</p></blockquote>
-<a href="https://goyalelectronics.com" class="btn" style="background:var(--secondary)" target="_blank" rel="noopener">Visit goyalelectronics.com</a></div>
+<span class="ws-pill">WEBSITE DESIGN BY GOYAL VALUERS</span>
+<h1>We Design <em>Websites</em> for <u>Anyone</u></h1>
+<p class="ws-lead">A website that brings enquiries, not just a visiting card.</p>
+<p class="ws-txt">For businesses, shops, professionals, institutes, valuers and valuation firms. Clear pages, an enquiry form and WhatsApp buttons that work on mobile.</p>
+<div class="ws-btns"><a class="ws-b wa" href="https://wa.me/919465353872?text=Hello%2C%20I%20am%20interested%20in%20a%20website." target="_blank" rel="noopener">WhatsApp for a quote &rarr;</a><a class="ws-b out" href="tel:+919465353872">&#128222; Call 9465353872</a></div>
+<div class="ws-mini"><div><b>4</b><span>live websites</span></div><div><b>Mobile</b><span>friendly design</span></div><div><b>You</b><span>can update it yourself</span></div></div>
 </div>
-<p style="text-align:center;max-width:720px;margin:34px auto 0">Our own valuation site, <strong>plantmachineryvaluation.in</strong>, has services, books, articles, sample reports, an enquiry form and an online test series, all editable without coding.</p>
-<p style="text-align:center"><a href="/" class="btn">Browse this site</a> <a href="/sample-report.html" class="btn" style="background:var(--secondary)">See a sample report</a></p>
-</div></section>
-
-<section><div class="container"><h2 class="section-title">How it works</h2><ol class="wv-steps">
-<li><strong>Talk</strong><br>Tell us about your business or practice and the customers you want.</li>
-<li><strong>Plan</strong><br>We agree the pages, content and what the site should do.</li>
-<li><strong>Build</strong><br>Your site is designed and built, and you review it.</li>
-<li><strong>Launch</strong><br>Domain, enquiry form and tracking are set up and tested.</li>
-</ol></div></section>
-
-
-<section id="wv-enquiry" style="background:var(--light)"><div class="container"><h2 class="section-title">Tell us about your website requirement</h2>
-<div class="enquiry-container">
+<div class="ws-stack" aria-hidden="true">
+<div class="ws-win w1"><div class="bar"><i></i><i></i><i></i><span>lumacandle.in</span></div><div class="scr"><div class="ln t"></div><div class="ln s"></div><div class="ln m"></div><div class="bt"><b></b><b></b></div></div></div>
+<div class="ws-win w2"><div class="bar"><i></i><i></i><i></i><span>aseeminvestments.in</span></div><div class="scr"><div class="ln t"></div><div class="ln s"></div><div class="ln m"></div><div class="bt"><b></b><b></b></div></div></div>
+<div class="ws-win w3"><div class="bar"><i></i><i></i><i></i><span>yourbusiness.in</span></div><div class="scr"><div class="ln t"></div><div class="ln s"></div><div class="ln m"></div><div class="bt"><b></b><b></b></div></div></div>
+<div class="ws-tag"><b>Designed as per your requirements</b>You choose what you need</div>
+</div></div></section>
+<div class="ws-strip"><div class="ws-wrap">
+<div><span class="ic">🎯</span><p style="margin:0"><b>Built around you</b><span>As per client requirements</span></p></div>
+<div><span class="ic">📱</span><p style="margin:0"><b>Mobile-friendly</b><span>Reads well on phones</span></p></div>
+<div><span class="ic">💬</span><p style="margin:0"><b>Enquiry ready</b><span>Form, call and WhatsApp</span></p></div>
+<div><span class="ic">✏️</span><p style="margin:0"><b>Easy to update</b><span>No developer needed</span></p></div>
+</div></div>
+<section class="ws-sec"><div class="ws-wrap"><p class="ws-kick">What you get</p><h2 class="ws-h2">What your website can include</h2><p class="ws-sub">Every website is designed as per the requirements of the client. You choose what you need.</p><div class="ws-feats"><div class="ws-f"><div class="ic">🧩</div><h3>Services</h3><p>A clear page for each service or product, written the way customers search for it.</p></div><div class="ws-f"><div class="ic">🏅</div><h3>Credibility</h3><p>Registration or licence details, qualifications and a short profile, so visitors trust you quickly.</p></div><div class="ws-f"><div class="ic">🏢</div><h3>Empanelments</h3><p>Clients, banks and organisations you work with, in one section you can update.</p></div><div class="ws-f"><div class="ic">⭐</div><h3>Work & testimonials</h3><p>Past work and customer feedback, with client names kept confidential where needed.</p></div><div class="ws-f"><div class="ic">📄</div><h3>Sample reports</h3><p>Samples, catalogues or redacted reports to view or download.</p></div><div class="ws-f"><div class="ic">📰</div><h3>Articles & guides</h3><p>Helpful articles that bring search visitors and show your expertise.</p></div><div class="ws-f"><div class="ic">📚</div><h3>Books & courses</h3><p>Products, books or courses with price and discount, ordered or enquired on WhatsApp.</p></div><div class="ws-f"><div class="ic">💬</div><h3>Enquiries</h3><p>Enquiry form with phone and email checks, plus call and WhatsApp buttons.</p></div><div class="ws-f"><div class="ic">📍</div><h3>Google visibility</h3><p>Search-friendly pages, sitemap, Maps and Business Profile guidance.</p></div><div class="ws-f"><div class="ic">📈</div><h3>Google Ads</h3><p>Optional landing pages and enquiry tracking to see which ads bring real leads.</p></div><div class="ws-f"><div class="ic">📱</div><h3>Mobile-friendly</h3><p>Clean design that reads well on phones, where most customers first look.</p></div><div class="ws-f"><div class="ic">✏️</div><h3>Easy updates</h3><p>Add articles, products or testimonials yourself through a simple editor.</p></div></div></div></section>
+<section class="ws-sec alt"><div class="ws-wrap"><p class="ws-kick">Our work</p><h2 class="ws-h2">Websites we have designed</h2><p class="ws-sub">Every website below is developed by Goyal Valuers. Each one is live, with what the client says about working with us.</p><div class="ws-sites"><div class="ws-site"><div class="bar"><i></i><i></i><i></i><span>lumacandle.in</span></div><div class="bd"><span class="live">● LIVE</span><h3><a href="https://lumacandle.in" target="_blank" rel="noopener">lumacandle.in</a></h3><blockquote><p>&ldquo;Understood our requirements, embedded them clearly. Timely response. Highly recommended!&rdquo;</p><p class="by">&mdash; LUMA Candles</p></blockquote><a class="vis" href="https://lumacandle.in" target="_blank" rel="noopener">Visit website &rarr;</a></div></div><div class="ws-site"><div class="bar"><i></i><i></i><i></i><span>gscjgn.in</span></div><div class="bd"><span class="live">● LIVE</span><h3><a href="https://gscjgn.in" target="_blank" rel="noopener">gscjgn.in</a></h3><blockquote><p>&ldquo;Very professional. Understood our needs quickly and delivered more than we expected. Thanks Sir.&rdquo;</p><p class="by">&mdash; gscjgn.in</p></blockquote><a class="vis" href="https://gscjgn.in" target="_blank" rel="noopener">Visit website &rarr;</a></div></div><div class="ws-site"><div class="bar"><i></i><i></i><i></i><span>aseeminvestments.in</span></div><div class="bd"><span class="live">● LIVE</span><h3><a href="https://aseeminvestments.in" target="_blank" rel="noopener">aseeminvestments.in</a></h3><blockquote><p>&ldquo;A perfect website for our needs: no flaws, no error messages, delivered within the committed time.&rdquo;</p><p class="by">&mdash; aseeminvestments.in</p></blockquote><a class="vis" href="https://aseeminvestments.in" target="_blank" rel="noopener">Visit website &rarr;</a></div></div><div class="ws-site"><div class="bar"><i></i><i></i><i></i><span>goyalelectronics.com</span></div><div class="bd"><span class="live">● LIVE</span><h3><a href="https://goyalelectronics.com" target="_blank" rel="noopener">goyalelectronics.com</a></h3><blockquote><p>&ldquo;Professional website at a very reasonable fee. Excellent value for money.&rdquo;</p><p class="by">&mdash; goyalelectronics.com</p></blockquote><a class="vis" href="https://goyalelectronics.com" target="_blank" rel="noopener">Visit website &rarr;</a></div></div></div>
+<p style="margin:26px 0 0;color:#5a4d52">Our own valuation site, <strong>plantmachineryvaluation.in</strong>, has services, books, articles, sample reports, an enquiry form and an online test series. <a href="/" style="color:var(--m);font-weight:700">Browse it</a> &middot; <a href="/sample-report.html" style="color:var(--m);font-weight:700">See a sample report</a></p></div></section>
+<section class="ws-sec"><div class="ws-wrap"><div class="ws-team">
+<div class="pp"><div class="ph">YG</div><div><span class="kk">WEBSITE DESIGNER</span><h3>Yojan Goyal</h3><p>Designs and builds each site.</p></div></div>
+<div class="pp"><img src="/WhatsApp%20Image%202026-02-06%20at%2019.08.12.jpeg" alt="Er. Chandan Goyal" width="96" height="96"><div><span class="kk">CONTENT &amp; STRATEGY</span><h3>Er. Chandan Goyal, MCA</h3><p>Content, strategy and valuation know-how.</p></div></div>
+</div></div></section>
+<section class="ws-sec alt"><div class="ws-wrap"><p class="ws-kick">Process</p><h2 class="ws-h2">How it works</h2><p class="ws-sub">Four simple steps from idea to a live website.</p><div class="ws-steps"><div class="ws-st"><b>Talk</b><span>Tell us about your business or practice and the customers you want.</span></div><div class="ws-st"><b>Plan</b><span>We agree the pages, content and what the site should do.</span></div><div class="ws-st"><b>Build</b><span>Your site is designed and built, and you review it.</span></div><div class="ws-st"><b>Launch</b><span>Domain, enquiry form and tracking are set up and tested.</span></div></div></div></section>
+<section class="ws-sec" id="wv-enquiry"><div class="ws-wrap"><div class="ws-enq">
+<div class="info"><h3>Tell us about your website requirement</h3><p>Share what you need and we will get back to you with a quote.</p><ul>
+<li>&#128222; <a href="tel:+919465353872">9465353872</a></li>
+<li>&#9993;&#65039; <a href="mailto:chandan.jgn@gmail.com">chandan.jgn@gmail.com</a></li>
+<li>&#128172; <a href="https://wa.me/919465353872?text=Hello%2C%20I%20am%20interested%20in%20a%20website." target="_blank" rel="noopener">WhatsApp us</a></li></ul></div>
+<div class="fm"><div class="enquiry-container">
 <form action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="02346f22-59e3-49ff-a222-170d735ee9c6">
 <input type="hidden" name="redirect" value="https://plantmachineryvaluation.in/thank-you-website/">
@@ -128,8 +134,6 @@ permalink: /websites-for-valuers/
 <p style="font-size:.85rem;color:#555;margin-top:10px">By submitting, you agree to be contacted about your enquiry. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
 </form>
 {% include form-check.html %}
-</div></div></section>
-<section class="wv-cta"><h2>Want a website for your business or practice?</h2><p>Share your requirement on WhatsApp and get a quote.</p>
-<a href="https://wa.me/919465353872?text=Hello%2C%20I%20am%20interested%20in%20a%20website." class="btn" style="background:var(--whatsapp)" target="_blank" rel="noopener">Ask for a quote</a>
-<p style="margin-top:16px">✉️ <a href="mailto:chandan.jgn@gmail.com" style="color:#fff;text-decoration:underline">chandan.jgn@gmail.com</a> &nbsp;|&nbsp; 📞 <a href="tel:+919465353872" style="color:#fff">9465353872</a></p></section>
-<p class="wv-note">Professionals, including valuers, should follow their regulator's or organisation's rules on what a website may state. Website content remains the responsibility of the owner.</p>
+</div></div></div></div></section>
+<p class="ws-note">Professionals, including valuers, should follow their regulator's or organisation's rules on what a website may state. Website content remains the responsibility of the owner.</p>
+</div>
