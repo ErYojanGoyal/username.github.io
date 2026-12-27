@@ -14,9 +14,8 @@ permalink: /books/
 <p><a href="#books" class="btn">Shop Books &rarr;</a> <a href="#examnest" class="btn bk-btn-2">ExamNest Test Series</a></p>
 </div>
 <div class="bk-stack" aria-hidden="true">
-<div class="cv cv-s cv-a"><small>GOYAL VALUERS</small><strong>Securities or Financial Assets</strong><span>Er. Chandan Goyal</span></div>
-<div class="cv cv-c"><small>GOYAL VALUERS</small><strong>Land &amp; Building</strong><span>Er. Chandan Goyal</span></div>
-<div class="cv cv-m cv-b"><small>GOYAL VALUERS</small><strong>Plant &amp; Machinery</strong><span>Er. Chandan Goyal</span></div>
+<img class="cvi cv-a" src="/covers/vol2.jpg" alt=""><img class="cvi cv-c" src="/covers/vol3.jpg" alt=""><img class="cvi cv-b" src="/covers/sfa-vol5.jpg" alt="">
+</div>
 </div>
 </div>
 </section>
@@ -89,7 +88,8 @@ permalink: /books/
 .bk-btn-2{background:#fff!important;color:#5b1a24!important;border:2px solid #5b1a24!important;padding:12px 26px}
 .bk-stack{position:relative;height:340px;display:flex;justify-content:center;align-items:flex-end}
 .bk-stack{max-width:480px;margin:0 auto;width:100%}.bk-stack .cv{position:absolute;bottom:0;width:150px;height:250px;box-shadow:0 14px 30px rgba(0,0,0,.28)}.bk-stack .cv strong{font-size:.95rem}
-.bk-stack .cv-a{left:0;height:235px;transform:rotate(-6deg)}.bk-stack .cv-c{left:50%;margin-left:-100px;height:310px;width:200px;z-index:2}.bk-stack .cv-c strong{font-size:1.2rem}.bk-stack .cv-b{right:0;height:235px;transform:rotate(6deg)}
+.bk-stack .cvi{position:absolute;bottom:0;border-radius:4px;box-shadow:0 14px 30px rgba(0,0,0,.3);height:auto}.bk-stack img.cv-a{width:170px}.bk-stack img.cv-b{width:170px}.bk-stack img.cv-c{width:220px}
+.bk-stack .cv-a{left:0;transform:rotate(-6deg)}.bk-stack .cv-c{left:50%;margin-left:-110px;z-index:2}.bk-stack .cv-c strong{font-size:1.2rem}.bk-stack .cv-b{right:0;transform:rotate(6deg)}
 .cv{background:linear-gradient(160deg,#6b1f2b,#4a1019);color:#f3e9d2;border-radius:3px 8px 8px 3px;border-left:8px solid #2e0a10;padding:16px 14px;display:flex;flex-direction:column;box-sizing:border-box;text-align:left;overflow:hidden}
 .cv small{font-size:.62rem;letter-spacing:.22em;color:#e8c36a;font-weight:700}
 .cv strong{font-family:Georgia,serif;font-size:1.15rem;line-height:1.2;margin-top:14px;color:#fff}
@@ -110,7 +110,7 @@ permalink: /books/
 .bk-card:hover,.bk-card:focus-visible{box-shadow:0 8px 22px rgba(91,26,36,.18);transform:translateY(-3px);outline:none}
 .bk-cover{position:relative;background:#f5ecd9;padding:18px 18px 10px;display:flex;justify-content:center}
 .bk-cover .cv{width:140px;height:190px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
-.bk-cover .cv strong{font-size:.82rem;margin-top:10px}.bk-cover img{height:190px;width:auto;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.bk-cover .cv strong{font-size:.82rem;margin-top:10px}.bk-cover img{height:230px;width:auto;border-radius:3px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
 .bk-off{position:absolute;top:10px;left:10px;background:#a87b1f;color:#fff;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:12px}
 .bk-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .bk-name{color:#5b1a24;font-size:.95rem;font-weight:700;line-height:1.35}.bk-name span{color:#a87b1f;font-weight:600}
@@ -124,7 +124,7 @@ permalink: /books/
 .bk-author img{width:170px;height:auto;border-radius:12px;border:3px solid #a87b1f;object-fit:cover;flex:0 0 auto}
 .bk-author h2{font-family:Georgia,serif;font-size:2.2rem;margin:4px 0 8px}.bk-author p{max-width:640px;margin:8px 0}
 @media(max-width:800px){.bk-hero-in{grid-template-columns:1fr}.bk-hero h1{font-size:2.8rem}.bk-stack{height:300px}.bk-feat{grid-template-columns:1fr 1fr;gap:12px}.bk-feat div{border:0;border-bottom:1px solid #e6d6b3}.bk-author-in{flex-direction:column;text-align:center}.bk-title{font-size:1.9rem}}
-@media(max-width:480px){.bk-grid{grid-template-columns:1fr 1fr;gap:12px}.bk-cover .cv,.bk-cover img{width:110px;height:150px}.bk-stack .cv{width:130px;height:200px}.bk-stack .cv-c{width:150px;height:240px;margin-left:-75px}.bk-stack .cv-a,.bk-stack .cv-b{height:190px}}
+@media(max-width:480px){.bk-grid{grid-template-columns:1fr 1fr;gap:12px}.bk-cover .cv{width:110px;height:150px}.bk-cover img{height:170px}.bk-stack img.cv-a,.bk-stack img.cv-b{width:120px}.bk-stack img.cv-c{width:160px;margin-left:-80px}}
 #bk-modal{border:0;border-radius:14px;padding:0;width:min(640px,94vw);max-height:88vh;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:Arial,sans-serif;color:#4a2a30}
 #bk-modal::backdrop{background:rgba(7,59,76,.55)}
 .bkm-body{padding:28px 30px 24px;overflow:auto;max-height:88vh;box-sizing:border-box}
