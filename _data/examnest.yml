@@ -2,7 +2,7 @@
 # Prices below are PER ASSET CLASS. The customer picks the asset class(es) and a duration;
 # the website multiplies by the number of asset classes chosen.
 # discount = percentage given to customers who order through the website on WhatsApp.
-discount: 15
+discount: 0
 website: "https://classplusapp.com/w/examnest/courses"
 asset_classes:
   - "Plant & Machinery"

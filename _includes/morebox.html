@@ -1,0 +1,9 @@
+<script>
+(function(){
+function setup(box){var sel=box.getAttribute('data-item'),items=[].slice.call(box.querySelectorAll(sel)),wrap=box.parentNode.querySelector('.more-wrap');if(!wrap)return;var btn=wrap.querySelector('.more-btn'),open=false;
+function apply(){var cols=parseInt(getComputedStyle(box).getPropertyValue('--cols'))||1,n=Math.max(cols,+box.getAttribute('data-show-m')||1);items.forEach(function(it,i){it.classList.toggle('is-extra',!open&&i>=n)});
+box.querySelectorAll('.bk-series').forEach(function(h){var g=h.nextElementSibling;h.classList.toggle('is-extra',!!g&&!g.querySelector(sel+':not(.is-extra)'))});
+wrap.hidden=items.length<=n;btn.textContent=open?'Show less ▴':'View all '+btn.getAttribute('data-total')+' '+btn.getAttribute('data-label')+' ▾'}
+btn.addEventListener('click',function(){open=!open;apply();if(!open)box.scrollIntoView({block:'start',behavior:'smooth'})});window.addEventListener('resize',apply);apply()}
+document.querySelectorAll('.morebox').forEach(setup)})();
+</script>
