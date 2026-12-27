@@ -4,31 +4,52 @@ title: Valuation Books and ExamNest Test Series
 description: Valuation books and the ExamNest online test series by Er. Chandan Goyal (Goyal Valuers). Buy on WhatsApp.
 permalink: /books/
 ---
-<section class="bk-hero"><div class="container"><h1>Valuation Books</h1><p>Books and online test practice for valuation learners and professionals, written by Er. Chandan Goyal. Order on WhatsApp.</p>
-<p><a href="#books" class="btn">Books</a> <a href="#examnest" class="btn" style="background:var(--secondary)">ExamNest Test Series</a></p></div></section>
+<section class="bk-hero">
+<div class="bk-hero-in">
+<div class="bk-hero-text">
+<span class="bk-pill">Books by Er. Chandan Goyal</span>
+<h1>Valuation <em>Books</em></h1>
+<p class="bk-tag">For Learning, Practice &amp; Professional Excellence.</p>
+<p>Study books on Land &amp; Building, Plant &amp; Machinery and Securities or Financial Assets, with chapter-wise coverage, practice questions and case studies.</p>
+<p><a href="#books" class="btn">Shop Books &rarr;</a> <a href="#examnest" class="btn bk-btn-2">ExamNest Test Series</a></p>
+</div>
+<div class="bk-stack" aria-hidden="true">
+<div class="cv cv-s cv-a"><small>GOYAL VALUERS</small><strong>Securities or Financial Assets</strong><span>Er. Chandan Goyal</span></div>
+<div class="cv cv-c"><small>GOYAL VALUERS</small><strong>Land &amp; Building</strong><span>Er. Chandan Goyal</span></div>
+<div class="cv cv-m cv-b"><small>GOYAL VALUERS</small><strong>Plant &amp; Machinery</strong><span>Er. Chandan Goyal</span></div>
+</div>
+</div>
+</section>
+<div class="bk-feat">
+<div><b>Chapter-wise coverage</b><span>Topics in the order of the syllabus</span></div>
+<div><b>Practice &amp; case studies</b><span>MCQs, case studies and mock tests</span></div>
+<div><b>By a Registered Valuer</b><span>Written from valuation practice</span></div>
+<div><b>Order on WhatsApp</b><span>Quick, simple ordering</span></div>
+</div>
+
 {% assign books = site.data.books.items %}{% if books.size > 0 %}
 <section id="books" class="bk-section">
-    <h2 class="bk-title">Our Books</h2>
-    <p class="bk-intro">Study books by Er. Chandan Goyal for valuation learners and professionals. The Securities or Financial Assets series is co-authored with CA Amit Garg.</p>
-    <div class="morebox r5-books" data-item=".bk-card" data-show-m="2">
-    {% assign groups = books | group_by: "series" %}
-    {% for g in groups %}
-        {% if g.name and g.name != "" %}<h3 class="bk-series">{{ g.name }}</h3>{% endif %}
-        <div class="bk-grid r5">
-        {% for b in g.items %}
-            {% assign mrp = b.mrp | plus: 0 %}{% assign disc = b.discount | plus: 0 %}
-            {% if b.net_price and b.net_price != "" %}{% assign net = b.net_price | plus: 0 %}{% else %}{% assign off = mrp | times: disc | divided_by: 100.0 %}{% assign net = mrp | minus: off | round %}{% endif %}
-            {% if mrp >= 1000 %}{% assign mrp_s = mrp | divided_by: 1000 | append: "," %}{% assign r = mrp | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% assign mrp_s = mrp_s | append: r %}{% else %}{% assign mrp_s = mrp %}{% endif %}
-            {% if net >= 1000 %}{% assign net_s = net | divided_by: 1000 | append: "," %}{% assign r = net | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% assign net_s = net_s | append: r %}{% else %}{% assign net_s = net %}{% endif %}
-            {% capture fullname %}{{ b.title }}{% if b.subtitle and b.subtitle != "" %} – {{ b.subtitle }}{% endif %}{% if b.volume and b.volume != "" %} ({{ b.volume }}){% endif %}{% endcapture %}
-            <div class="bk-card" role="button" tabindex="0" aria-haspopup="dialog" title="Click for book details">
-                <div class="bk-name">{{ b.subtitle }}{% if b.volume and b.volume != "" %} <span>· {{ b.volume }}</span>{% endif %}</div>
-                {% if b.authors and b.authors != "" %}<div class="bk-auth">{{ b.authors }}</div>{% endif %}
-                <div class="bk-foot">
-                    <span class="bk-price">{% if mrp > 0 %}{% if disc > 0 or net < mrp %}<s>₹{{ mrp_s }}</s> {% endif %}<b>₹{{ net_s }}</b>{% else %}Price on request{% endif %}</span>
-                    {% if b.available %}<a class="bk-buy" target="_blank" rel="noopener" href="https://wa.me/919465353872?text={{ 'I would like to buy the book: ' | append: fullname | strip | url_encode }}">Buy</a>{% else %}<span class="bk-soon">Soon</span>{% endif %}
-                </div>
-                <span class="bk-more">Details &amp; contents ›</span>
+<p class="bk-kicker">OUR COLLECTION</p>
+<h2 class="bk-title">All Books</h2>
+<p class="bk-intro">Study books by Er. Chandan Goyal for valuation learners and professionals. The Securities or Financial Assets series is co-authored with CA Amit Garg.</p>
+{% assign groups = books | group_by: "series" %}
+{% for g in groups %}
+{% if g.name and g.name != "" %}<h3 class="bk-series">{{ g.name }}</h3>{% endif %}
+<div class="bk-grid">
+{% for b in g.items %}
+{% assign mrp = b.mrp | plus: 0 %}{% assign disc = b.discount | plus: 0 %}
+{% if b.net_price and b.net_price != "" %}{% assign net = b.net_price | plus: 0 %}{% else %}{% assign off = mrp | times: disc | divided_by: 100.0 %}{% assign net = mrp | minus: off | round %}{% endif %}
+{% if mrp >= 1000 %}{% assign mrp_s = mrp | divided_by: 1000 | append: "," %}{% assign r = mrp | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% assign mrp_s = mrp_s | append: r %}{% else %}{% assign mrp_s = mrp %}{% endif %}
+{% if net >= 1000 %}{% assign net_s = net | divided_by: 1000 | append: "," %}{% assign r = net | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% assign net_s = net_s | append: r %}{% else %}{% assign net_s = net %}{% endif %}
+{% capture fullname %}{{ b.title }}{% if b.subtitle and b.subtitle != "" %} – {{ b.subtitle }}{% endif %}{% if b.volume and b.volume != "" %} ({{ b.volume }}){% endif %}{% endcapture %}
+<div class="bk-card" role="button" tabindex="0" aria-haspopup="dialog" title="Click for book details">
+<div class="bk-cover">{% if b.cover and b.cover != "" %}<img src="/{{ b.cover }}" alt="{{ fullname | strip | escape }}" loading="lazy">{% else %}<div class="cv{% if b.series contains 'Securities' %} cv-s{% endif %}"><small>GOYAL VALUERS</small><strong>{{ b.subtitle }}</strong>{% if b.volume and b.volume != "" %}<em>{{ b.volume }}</em>{% endif %}<span>{{ b.authors }}</span></div>{% endif %}{% if mrp > 0 and disc > 0 %}<span class="bk-off">{{ disc }}% OFF</span>{% endif %}</div>
+<div class="bk-body">
+<div class="bk-name">{{ b.subtitle }}{% if b.volume and b.volume != "" %} <span>· {{ b.volume }}</span>{% endif %}</div>
+{% if b.authors and b.authors != "" %}<div class="bk-auth">{{ b.authors }}</div>{% endif %}
+<div class="bk-price">{% if mrp > 0 %}<b>₹{{ net_s }}</b>{% if disc > 0 or net < mrp %} <s>₹{{ mrp_s }}</s>{% endif %}{% else %}Price on request{% endif %}</div>
+{% if b.available %}<a class="bk-buy" target="_blank" rel="noopener" href="https://wa.me/919465353872?text={{ 'I would like to buy the book: ' | append: fullname | strip | url_encode }}">Buy on WhatsApp</a>{% else %}<span class="bk-soon">Coming soon</span>{% endif %}
+<span class="bk-more">Details &amp; contents ›</span>
                 <template class="bk-detail">
                     <p class="bkm-series">{{ b.title }}</p>
                     <h3 id="bkm-title">{{ b.subtitle }}{% if b.volume and b.volume != "" %} <span>· {{ b.volume }}</span>{% endif %}</h3>
@@ -41,31 +62,69 @@ permalink: /books/
                         <button type="button" class="bkm-back" data-close>← Back to website</button>
                     </div>
                 </template>
-            </div>
-        {% endfor %}
-        </div>
-    {% endfor %}
-    </div>
-    <p class="more-wrap" hidden><button type="button" class="more-btn" data-total="{{ books.size }}" data-label="books">View all {{ books.size }} books ▾</button></p>
+</div>
+</div>
+{% endfor %}
+</div>
+{% endfor %}
 </section>
 <dialog id="bk-modal" aria-labelledby="bkm-title"><button type="button" class="bkm-x" data-close aria-label="Close">×</button><div class="bkm-body"></div></dialog>
+{% endif %}
+
+<section class="bk-author"><div class="bk-author-in">
+<img src="/WhatsApp%20Image%202026-02-06%20at%2019.08.12.jpeg" alt="Er. Chandan Goyal" width="200" height="250" loading="lazy">
+<div><p class="bk-kicker" style="color:#e8c36a">MEET THE AUTHOR</p><h2>Er. Chandan Goyal</h2>
+<p>B.E. (Industrial Engineering), MCA &nbsp;|&nbsp; Registered Valuer (Plant &amp; Machinery) &nbsp;|&nbsp; Goyal Valuers</p>
+<p>Over 10 years of hands-on manufacturing experience, 10 years in education and management, and valuation practice since 2022. The books bring that practical experience to valuation learners.</p>
+<p><a href="/#enquiry" class="btn">Enquire Now</a></p></div></div></section>
+
 <style>
-.bk-section{padding:40px 5%;background:#faf6ee;font-family:Arial,sans-serif;max-width:1200px;margin:0 auto}
-.bk-title{color:#5b1a24;font-size:22px;text-align:center;margin:0 0 6px}
-.bk-intro{color:#6b5a55;font-size:14px;text-align:center;margin:0 0 18px}
-.bk-series{color:#5b1a24;font-size:14px;font-weight:700;margin:4px 0 8px;text-transform:uppercase;letter-spacing:.5px}
-.bk-grid+.bk-series{margin-top:16px}
-.bk-card{background:#fff;border:1px solid #e6d6b3;border-radius:9px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
-.bk-name{color:#5b1a24;font-size:13px;font-weight:700;line-height:1.35}
-.bk-name span{color:#a87b1f;font-weight:600}
-.bk-auth{color:#6b5a55;font-size:12px}
-.bk-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px}
-.bk-price{font-size:13px;color:#4a2a30}.bk-price s{color:#999}.bk-price b{color:#5b1a24;font-size:15px}
-.bk-buy{background:#a87b1f;color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:6px;text-decoration:none}
-.bk-soon{color:#6b5a55;font-size:12px}
-.bk-card{cursor:pointer;transition:box-shadow .2s,border-color .2s}
-.bk-card:hover,.bk-card:focus-visible{border-color:#a87b1f;box-shadow:0 4px 14px rgba(7,59,76,.12);outline:none}
-.bk-more{color:#a87b1f;font-size:11.5px;font-weight:700;margin-top:4px}
+.bk-hero{background:linear-gradient(135deg,#faf6ee 0%,#f5ecd9 100%);padding:56px 5% 50px}
+.bk-hero-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center}
+.bk-pill{display:inline-block;background:#fff;border:1px solid #e6d6b3;color:#5b1a24;font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:20px}
+.bk-hero h1{font-family:Georgia,'Times New Roman',serif;font-size:4rem;line-height:1.05;margin:16px 0 8px;color:#5b1a24}
+.bk-hero h1 em{color:#a87b1f;font-style:italic}
+.bk-tag{font-size:1.35rem;font-weight:600;color:#4a2a30;margin:0 0 10px}
+.bk-hero p{max-width:540px}
+.bk-btn-2{background:#fff!important;color:#5b1a24!important;border:2px solid #5b1a24!important;padding:12px 26px}
+.bk-stack{position:relative;height:340px;display:flex;justify-content:center;align-items:flex-end}
+.bk-stack{max-width:480px;margin:0 auto;width:100%}.bk-stack .cv{position:absolute;bottom:0;width:150px;height:250px;box-shadow:0 14px 30px rgba(0,0,0,.28)}.bk-stack .cv strong{font-size:.95rem}
+.bk-stack .cv-a{left:0;height:235px;transform:rotate(-6deg)}.bk-stack .cv-c{left:50%;margin-left:-100px;height:310px;width:200px;z-index:2}.bk-stack .cv-c strong{font-size:1.2rem}.bk-stack .cv-b{right:0;height:235px;transform:rotate(6deg)}
+.cv{background:linear-gradient(160deg,#6b1f2b,#4a1019);color:#f3e9d2;border-radius:3px 8px 8px 3px;border-left:8px solid #2e0a10;padding:16px 14px;display:flex;flex-direction:column;box-sizing:border-box;text-align:left;overflow:hidden}
+.cv small{font-size:.62rem;letter-spacing:.22em;color:#e8c36a;font-weight:700}
+.cv strong{font-family:Georgia,serif;font-size:1.15rem;line-height:1.2;margin-top:14px;color:#fff}
+.cv em{font-style:normal;color:#e8c36a;font-size:.8rem;margin-top:8px;font-weight:700}
+.cv span{margin-top:auto;font-size:.72rem;border-top:1px solid rgba(232,195,106,.5);padding-top:8px}
+.cv-s{background:linear-gradient(160deg,#8a6417,#5b4010)}.cv-s small{color:#fff3cf}
+.cv-m{background:linear-gradient(160deg,#4a1019,#2e0a10)}
+.bk-feat{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:1100px;margin:0 auto;padding:22px 5%}
+.bk-feat div{padding:6px 18px;border-right:1px solid #e6d6b3}.bk-feat div:last-child{border:0}
+.bk-feat b{display:block;color:#5b1a24}.bk-feat span{font-size:.9rem;color:#6b5a55}
+.bk-section{padding:40px 5% 50px;background:#faf6ee;font-family:inherit;max-width:none;margin:0}
+.bk-kicker{color:#a87b1f;font-weight:800;letter-spacing:.18em;font-size:.8rem;margin:0;text-align:center}
+.bk-title{font-family:Georgia,'Times New Roman',serif;color:#5b1a24;font-size:2.4rem;text-align:center;margin:4px 0 6px}
+.bk-intro{color:#6b5a55;font-size:1rem;text-align:center;margin:0 auto 22px;max-width:760px}
+.bk-series{max-width:1150px;margin:26px auto 12px;color:#5b1a24;font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border-bottom:2px solid #e6d6b3;padding-bottom:6px}
+.bk-grid{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.bk-card{background:#fff;border:1px solid #e6d6b3;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:box-shadow .2s,transform .2s}
+.bk-card:hover,.bk-card:focus-visible{box-shadow:0 8px 22px rgba(91,26,36,.18);transform:translateY(-3px);outline:none}
+.bk-cover{position:relative;background:#f5ecd9;padding:18px 18px 10px;display:flex;justify-content:center}
+.bk-cover .cv{width:140px;height:190px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.bk-cover .cv strong{font-size:.82rem;margin-top:10px}.bk-cover img{height:190px;width:auto;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.bk-off{position:absolute;top:10px;left:10px;background:#a87b1f;color:#fff;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:12px}
+.bk-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.bk-name{color:#5b1a24;font-size:.95rem;font-weight:700;line-height:1.35}.bk-name span{color:#a87b1f;font-weight:600}
+.bk-auth{color:#6b5a55;font-size:.82rem}
+.bk-price{margin-top:auto;padding-top:4px;font-size:.9rem;color:#4a2a30}.bk-price b{color:#5b1a24;font-size:1.3rem}.bk-price s{color:#999;margin-left:4px}
+.bk-buy{display:block;text-align:center;background:#25d366;color:#fff;font-weight:700;padding:9px 10px;border-radius:7px;text-decoration:none;font-size:.9rem}
+.bk-soon{color:#6b5a55;font-size:.85rem}
+.bk-more{color:#a87b1f;font-size:.8rem;font-weight:700;text-align:center}
+.bk-author{background:linear-gradient(135deg,#4a1019,#7a2a36);color:#fff;padding:44px 5%}
+.bk-author-in{max-width:1000px;margin:0 auto;display:flex;gap:30px;align-items:center}
+.bk-author img{width:170px;height:auto;border-radius:12px;border:3px solid #a87b1f;object-fit:cover;flex:0 0 auto}
+.bk-author h2{font-family:Georgia,serif;font-size:2.2rem;margin:4px 0 8px}.bk-author p{max-width:640px;margin:8px 0}
+@media(max-width:800px){.bk-hero-in{grid-template-columns:1fr}.bk-hero h1{font-size:2.8rem}.bk-stack{height:300px}.bk-feat{grid-template-columns:1fr 1fr;gap:12px}.bk-feat div{border:0;border-bottom:1px solid #e6d6b3}.bk-author-in{flex-direction:column;text-align:center}.bk-title{font-size:1.9rem}}
+@media(max-width:480px){.bk-grid{grid-template-columns:1fr 1fr;gap:12px}.bk-cover .cv,.bk-cover img{width:110px;height:150px}.bk-stack .cv{width:130px;height:200px}.bk-stack .cv-c{width:150px;height:240px;margin-left:-75px}.bk-stack .cv-a,.bk-stack .cv-b{height:190px}}
 #bk-modal{border:0;border-radius:14px;padding:0;width:min(640px,94vw);max-height:88vh;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:Arial,sans-serif;color:#4a2a30}
 #bk-modal::backdrop{background:rgba(7,59,76,.55)}
 .bkm-body{padding:28px 30px 24px;overflow:auto;max-height:88vh;box-sizing:border-box}
@@ -83,9 +142,7 @@ permalink: /books/
 .bkm-buy{background:#25d366;color:#fff;font-weight:700;font-size:15px;padding:11px 20px;border-radius:8px;text-decoration:none}
 .bkm-back{background:#fff;color:#5b1a24;border:2px solid #5b1a24;font-weight:700;font-size:15px;padding:9px 18px;border-radius:8px;cursor:pointer;font-family:inherit}
 @media (max-width:520px){.bkm-body{padding:22px 18px 18px}.bkm-actions{bottom:-18px}#bk-modal h3{font-size:19px}.bkm-actions>*{flex:1 1 100%;text-align:center}}
-@media (max-width:580px){.bk-section{padding:32px 5%}}
 </style>
-{% endif %}
 {% include examnest.html %}
 <section id="payment" style="text-align:center; background:#faf6ee;">
     <h2 class="section-title">Book Purchase &amp; Payments</h2>
