@@ -144,7 +144,7 @@ items:
     mrp: 2500
     discount: 60
     net_price: ""
-    cover: ""
+    cover: "covers/sfa-vol1.jpg"
     available: yes
 
   - series: "Securities or Financial Assets"
